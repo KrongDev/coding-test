@@ -6,22 +6,22 @@
 
 | 플랫폼 | 풀이 수 | 구성 |
 | --- | ---: | --- |
-| 백준 | 119 | 브론즈 15 · 실버 83 · 골드 21 |
+| 백준 | 120 | 브론즈 16 · 실버 83 · 골드 21 |
 | 프로그래머스 | 95 | Level 1 55 · Level 2 27 · Level 3 4 · Level 4 1 · PCCP 모의고사 1회 7 · 기타 1 |
 | LeetCode | 70 | 문제별 폴더 37 · 단일 파일 33 |
-| **합계** | **284** | |
+| **합계** | **285** | |
 
 ## 🌱 풀이 기록
 
 ![풀이 잔디](assets/solved-heatmap.svg)
 
-최근 1년 **112문제** · 이번 달 **6문제** · 현재 연속 **2일** · 최장 연속 **11일**
+최근 1년 **90문제** · 이번 달 **2문제** · 현재 연속 **1일** · 최장 연속 **11일**
 
 | 2024년 | 2025년 | 2026년 |
 | ---: | ---: | ---: |
-| 90 | 148 | 46 |
+| 90 | 148 | 47 |
 
-<sub>풀이 파일이 저장소에 처음 추가된 날짜 기준 · 2026-11-17 갱신</sub>
+<sub>풀이 파일이 저장소에 처음 추가된 날짜 기준 · 2026-12-07 갱신</sub>
 
 ## 📁 구조
 
@@ -45,11 +45,12 @@ src/main/java/com/codingTest/
 ### 백준
 
 <details>
-<summary>브론즈 (15)</summary>
+<summary>브론즈 (16)</summary>
 
 - [1919](https://www.acmicpc.net/problem/1919) · [풀이](src/main/java/com/codingTest/baekzoon/bronze/Problem1919.java)
 - [1934](https://www.acmicpc.net/problem/1934) · [풀이](src/main/java/com/codingTest/baekzoon/bronze/Problem1934.java)
 - [2748](https://www.acmicpc.net/problem/2748) 피보나치 수 2 · [풀이](src/main/java/com/codingTest/baekzoon/bronze/Problem2748.java)
+- [2798](https://www.acmicpc.net/problem/2798) 블랙잭 · [풀이](src/main/java/com/codingTest/baekzoon/bronze/Problem2798.java)
 - [5073](https://www.acmicpc.net/problem/5073) · [풀이](src/main/java/com/codingTest/baekzoon/bronze/Problem5073.java)
 - [8958](https://www.acmicpc.net/problem/8958) OX퀴즈 · [풀이](src/main/java/com/codingTest/baekzoon/bronze/Problem8958.java)
 - [9933](https://www.acmicpc.net/problem/9933) · [풀이](src/main/java/com/codingTest/baekzoon/bronze/Problem9933.java)

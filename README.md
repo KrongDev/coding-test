@@ -6,20 +6,20 @@
 
 | 플랫폼 | 풀이 수 | 구성 |
 | --- | ---: | --- |
-| 백준 | 121 | 브론즈 17 · 실버 83 · 골드 21 |
+| 백준 | 122 | 브론즈 18 · 실버 83 · 골드 21 |
 | 프로그래머스 | 95 | Level 1 55 · Level 2 27 · Level 3 4 · Level 4 1 · PCCP 모의고사 1회 7 · 기타 1 |
 | LeetCode | 70 | 문제별 폴더 37 · 단일 파일 33 |
-| **합계** | **286** | |
+| **합계** | **287** | |
 
 ## 🌱 풀이 기록
 
 ![풀이 잔디](assets/solved-heatmap.svg)
 
-최근 1년 **91문제** · 이번 달 **3문제** · 현재 연속 **2일** · 최장 연속 **11일**
+최근 1년 **92문제** · 이번 달 **4문제** · 현재 연속 **2일** · 최장 연속 **11일**
 
 | 2024년 | 2025년 | 2026년 |
 | ---: | ---: | ---: |
-| 90 | 148 | 48 |
+| 90 | 148 | 49 |
 
 <sub>풀이 파일이 저장소에 처음 추가된 날짜 기준 · 2026-12-08 갱신</sub>
 
@@ -45,7 +45,7 @@ src/main/java/com/codingTest/
 ### 백준
 
 <details>
-<summary>브론즈 (17)</summary>
+<summary>브론즈 (18)</summary>
 
 - [1919](https://www.acmicpc.net/problem/1919) · [풀이](src/main/java/com/codingTest/baekzoon/bronze/Problem1919.java)
 - [1934](https://www.acmicpc.net/problem/1934) · [풀이](src/main/java/com/codingTest/baekzoon/bronze/Problem1934.java)
@@ -57,6 +57,7 @@ src/main/java/com/codingTest/
 - [9933](https://www.acmicpc.net/problem/9933) · [풀이](src/main/java/com/codingTest/baekzoon/bronze/Problem9933.java)
 - [11328](https://www.acmicpc.net/problem/11328) · [풀이](src/main/java/com/codingTest/baekzoon/bronze/Problem11328.java)
 - [13300](https://www.acmicpc.net/problem/13300) · [풀이](src/main/java/com/codingTest/baekzoon/bronze/Problem13300.java)
+- [19532](https://www.acmicpc.net/problem/19532) 수학은 비대면강의입니다 · [풀이](src/main/java/com/codingTest/baekzoon/bronze/Problem19532.java)
 - [23881](https://www.acmicpc.net/problem/23881) · [풀이](src/main/java/com/codingTest/baekzoon/bronze/Problem23881.java)
 - [23968](https://www.acmicpc.net/problem/23968) · [풀이](src/main/java/com/codingTest/baekzoon/bronze/Problem23968.java)
 - [23969](https://www.acmicpc.net/problem/23969) · [풀이](src/main/java/com/codingTest/baekzoon/bronze/Problem23969.java)

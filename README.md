@@ -6,20 +6,20 @@
 
 | 플랫폼 | 풀이 수 | 구성 |
 | --- | ---: | --- |
-| 백준 | 124 | 브론즈 18 · 실버 85 · 골드 21 |
+| 백준 | 125 | 브론즈 18 · 실버 86 · 골드 21 |
 | 프로그래머스 | 95 | Level 1 55 · Level 2 27 · Level 3 4 · Level 4 1 · PCCP 모의고사 1회 7 · 기타 1 |
 | LeetCode | 70 | 문제별 폴더 37 · 단일 파일 33 |
-| **합계** | **289** | |
+| **합계** | **290** | |
 
 ## 🌱 풀이 기록
 
 ![풀이 잔디](assets/solved-heatmap.svg)
 
-최근 1년 **94문제** · 이번 달 **6문제** · 현재 연속 **3일** · 최장 연속 **11일**
+최근 1년 **95문제** · 이번 달 **7문제** · 현재 연속 **3일** · 최장 연속 **11일**
 
 | 2024년 | 2025년 | 2026년 |
 | ---: | ---: | ---: |
-| 90 | 148 | 51 |
+| 90 | 148 | 52 |
 
 <sub>풀이 파일이 저장소에 처음 추가된 날짜 기준 · 2026-12-09 갱신</sub>
 
@@ -69,7 +69,7 @@ src/main/java/com/codingTest/
 </details>
 
 <details>
-<summary>실버 (85)</summary>
+<summary>실버 (86)</summary>
 
 - [1002](https://www.acmicpc.net/problem/1002) · [풀이](src/main/java/com/codingTest/baekzoon/silver/Problem1002.java)
 - [1010](https://www.acmicpc.net/problem/1010) · [풀이](src/main/java/com/codingTest/baekzoon/silver/Problem1010.java)
@@ -141,6 +141,7 @@ src/main/java/com/codingTest/
 - [14244](https://www.acmicpc.net/problem/14244) · [풀이](src/main/java/com/codingTest/baekzoon/silver/Problem14244.java)
 - [14501](https://www.acmicpc.net/problem/14501) 퇴사 · [풀이](src/main/java/com/codingTest/baekzoon/silver/Problem14501.java)
 - [14713](https://www.acmicpc.net/problem/14713) · [풀이](src/main/java/com/codingTest/baekzoon/silver/Problem14713.java)
+- [14888](https://www.acmicpc.net/problem/14888) 연산자 끼워넣기 · [풀이](src/main/java/com/codingTest/baekzoon/silver/Problem14888.java)
 - [15815](https://www.acmicpc.net/problem/15815) · [풀이](src/main/java/com/codingTest/baekzoon/silver/Problem15815.java)
 - [16165](https://www.acmicpc.net/problem/16165) · [풀이](src/main/java/com/codingTest/baekzoon/silver/Problem16165.java)
 - [17219](https://www.acmicpc.net/problem/17219) · [풀이](src/main/java/com/codingTest/baekzoon/silver/Problem17219.java)
